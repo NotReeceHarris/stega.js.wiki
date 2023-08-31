@@ -1,1 +1,1 @@
-#
+![](https://github.com/NotReeceHarris/stega.js/raw/main/readme/steg-logo-nostroke.svg)
