@@ -17,7 +17,7 @@ stegajs alpha-encode --plaintext "Hello World" --input "image.formatted.png" --o
 # // This will return a "tag" this is needed to decrypt the message alongside the keystring
 
 # Decode an encoded image
-stegajs alpha-decode --input "image.encoded.png" --keystring "xxxxxxxxxxxxxx:xxxxxxx" --tag"xxxxxxxxxx"
+stegajs alpha-decode --input "image.encoded.png" --keystring "xxxxxxxxxxxxxx:xxxxxxx" --tag "xxxxxxxxxx"
 # // Will return the decoded message
 ```
 
