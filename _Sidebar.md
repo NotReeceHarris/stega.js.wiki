@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/NotReeceHarris/stega.js/a0af3ec1c3039a1cd6fbed5a6546bc262fb43b1d/readme/steg-logo.svg)
+![](https://github.com/NotReeceHarris/stega.js/raw/main/readme/stega-logo-background-rounded.svg)
